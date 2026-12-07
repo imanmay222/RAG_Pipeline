@@ -1,0 +1,11 @@
+Object-Oriented Programming
+Python supports object-oriented programming (OOP). The four major concepts of OOP are encapsulation, inheritance, polymorphism, and abstraction.
+Classes act as blueprints for creating objects. Objects contain data and methods that define their behavior.
+Libraries and Frameworks
+Python has a large ecosystem of libraries and frameworks. NumPy is used for numerical computing, Pandas is used for data manipulation, Matplotlib is used for visualization, and Scikit-learn is used for machine learning.
+Frameworks such as Django, Flask, and FastAPI help developers build web applications and APIs.
+Python in Artificial Intelligence
+Python plays an important role in artificial intelligence and machine learning. Libraries such as PyTorch, TensorFlow, and Transformers allow developers to build, train, and deploy machine learning models.
+Python is also widely used in Natural Language Processing (NLP), where computers process and understand human language.
+Conclusion
+Python is a versatile programming language suitable for beginners as well as experienced developers. Its readable syntax, extensive libraries, and strong community support make it one of the most widely used programming languages in the world.
